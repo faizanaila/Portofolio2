@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'burgundy': '#780000',
+                        'red-primary': '#C1121F',
+                        'cream': '#FDF0D5',
+                        'navy': '#003049',
+                        'blue-light': '#669BBC'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #C1121F 0%, #780000 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(120, 0, 0, 0.2);
+        }
+        
+        .skill-tag {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-tag:hover {
+            transform: scale(1.05);
+            background: #C1121F;
+            color: #FDF0D5;
+        }
+    </style>
+</head>
+<body class="bg-cream">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-navy/95 backdrop-blur-sm z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-cream">Portfolio</h1>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-cream hover:text-blue-light transition">Home</a>
+                    <a href="#about" class="text-cream hover:text-blue-light transition">About</a>
+                    <a href="#projects" class="text-cream hover:text-blue-light transition">Projects</a>
+                    <a href="#skills" class="text-cream hover:text-blue-light transition">Skills</a>
+                    <a href="#contact" class="text-cream hover:text-blue-light transition">Contact</a>
+                </div>
+                <button class="md:hidden text-cream">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 bg-gradient-to-br from-navy to-blue-light">
+        <div class="max-w-7xl mx-auto px-6 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-cream space-y-6">
+                    <h2 class="text-5xl md:text-7xl font-bold leading-tight">
+                        Hi, I'm <span class="text-red-primary">Nini</span>
+                    </h2>
+                    <p class="text-xl md:text-2xl text-blue-light font-semibold">Front-End Engineer</p>
+                    <p class="text-lg text-cream/80 leading-relaxed">
+                        Saya seorang Front-End Developer yang suka menghidupkan desain menjadi website yang interaktif dan responsif. Saya terbiasa membangun tampilan yang rapi, mudah digunakan, dan nyaman di berbagai perangkat.
+                    </p>
+                    <div class="flex gap-4 pt-4">
+                        <a href="#contact" class="bg-red-primary hover:bg-burgundy text-cream px-8 py-3 rounded-lg font-semibold transition transform hover:scale-105">
+                            Get In Touch
+                        </a>
+                        <a href="#projects" class="border-2 border-cream text-cream hover:bg-cream hover:text-navy px-8 py-3 rounded-lg font-semibold transition">
+                            View Work
+                        </a>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-red-primary rounded-full blur-3xl opacity-30 animate-pulse"></div>
+                        <img src="img/foto nini.jpeg" 
+                             alt="Profile" 
+                             class="relative w-80 h-80 rounded-full object-cover border-8 border-cream shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-cream">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-navy mb-12 text-center">About Me</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-navy/80 text-lg leading-relaxed">
+                        Saya adalah seorang siswi yang berfokus pada pengembangan frontend dan menyukai pembuatan antarmuka yang bersih, responsif, dan ramah pengguna. Saya sangat antusias dalam mempelajari teknologi web modern dan meningkatkan keterampilan saya melalui proyek-proyek praktis.
+                    </p>
+                    <p class="text-navy/80 text-lg leading-relaxed">
+                        Tujuan saya adalah menjadi frontend developer yang mampu membuat tampilan website yang rapi, responsif, dan mudah digunakan oleh semua orang.
+
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="bg-navy/5 p-6 rounded-lg">
+                            <h3 class="text-3xl font-bold text-red-primary mb-2">10+</h3>
+                            <p class="text-navy/70">Projects Completed</p>
+                        </div>
+                        <div class="bg-navy/5 p-6 rounded-lg">
+                            <h3 class="text-3xl font-bold text-red-primary mb-2">1+</h3>
+                            <p class="text-navy/70">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-navy p-8 rounded-2xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-cream mb-6">What I Do ? ? 😯</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-red-primary p-2 rounded-lg mt-1">
+                                <svg class="w-6 h-6 text-cream" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-cream font-semibold text-lg">Frontend Development</h4>
+                                <p class="text-blue-light">Membangun tampilan website yang rapi, responsif, dan mudah digunakan menggunakan HTML, CSS, dan JavaScript.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-red-primary p-2 rounded-lg mt-1">
+                                <svg class="w-6 h-6 text-cream" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-cream font-semibold text-lg"> Implementasi UI</h4>
+                                <p class="text-blue-light">Mengubah desain menjadi tampilan website yang fungsional dan sesuai dengan kebutuhan pengguna.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-red-primary p-2 rounded-lg mt-1">
+                                <svg class="w-6 h-6 text-cream" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-cream font-semibold text-lg">Responsive Web Design</h4>
+                                <p class="text-blue-light">Membuat website yang dapat menyesuaikan dengan berbagai ukuran layar seperti mobile, tablet, dan desktop.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-navy">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-cream mb-12 text-center">Featured Projects</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-cream rounded-xl overflow-hidden shadow-xl card-hover">
+                    <div class="h-48 bg-gradient-to-br from-red-primary to-burgundy"></div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-navy mb-3">Website E-Commerce</h3>
+                        <p class="text-navy/70 mb-4">Website e-commerce dengan tampilan modern dan responsif, dilengkapi fitur katalog produk, keranjang belanja, dan halaman detail produk. Fokus pada pengalaman pengguna dan performa tampilan.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-navy/10 text-navy px-3 py-1 rounded-full text-sm">React</span>
+                            <span class="bg-navy/10 text-navy px-3 py-1 rounded-full text-sm">Tailwind CSS</span>
+                            <span class="bg-navy/10 text-navy px-3 py-1 rounded-full text-sm">API</span>
+                        </div>
+                        <a href="#" class="text-red-primary font-semibold hover:text-burgundy transition">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="bg-cream rounded-xl overflow-hidden shadow-xl card-hover">
+                    <div class="h-48 bg-gradient-to-br from-blue-light to-navy"></div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-navy mb-3">Aplikasi Task Management</h3>
+                        <p class="text-navy/70 mb-4">Aplikasi manajemen tugas berbasis web untuk mengatur aktivitas harian dengan fitur tambah, edit, dan hapus task secara real-time.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-navy/10 text-navy px-3 py-1 rounded-full text-sm">Vue.js</span>
+                            <span class="bg-navy/10 text-navy px-3 py-1 rounded-full text-sm">Firebase</span>
+                            <span class="bg-navy/10 text-navy px-3 py-1 rounded-full text-sm">Tailwind CSS</span>
+                        </div>
+                        <a href="#" class="text-red-primary font-semibold hover:text-burgundy transition">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="bg-cream rounded-xl overflow-hidden shadow-xl card-hover">
+                    <div class="h-48 bg-gradient-to-br from-burgundy to-red-primary"></div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-navy mb-3">Dashboard Admin</h3>
+                        <p class="text-navy/70 mb-4">Dashboard admin dengan visualisasi data interaktif berupa chart dan tabel, dirancang untuk memudahkan monitoring dan analisis data.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-navy/10 text-navy px-3 py-1 rounded-full text-sm">Recharts</span>
+                            <span class="bg-navy/10 text-navy px-3 py-1 rounded-full text-sm">Tailwind CSS</span>
+                            <span class="bg-navy/10 text-navy px-3 py-1 rounded-full text-sm">React</span>
+                        </div>
+                        <a href="#" class="text-red-primary font-semibold hover:text-burgundy transition">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-cream">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-navy mb-12 text-center">Technical Skills</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold text-navy mb-4">Frontend</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">React</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">Vue.js</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">TypeScript</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold text-navy mb-4">Backend</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">Node.js</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">Python</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">Java</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">Go</span>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold text-navy mb-4">Database</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">PostgreSQL</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">MongoDB</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">Redis</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">MySQL</span>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold text-navy mb-4">DevOps</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">Docker</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">Kubernetes</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">AWS</span>
+                        <span class="skill-tag bg-navy/10 text-navy px-3 py-2 rounded-lg text-sm font-semibold cursor-pointer">CI/CD</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-navy">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-cream mb-6 text-center">Get In Touch</h2>
+            <p class="text-blue-light text-center mb-12 text-lg">Have a project in mind? Let's work together! Send your mind here.</p>
+            <div class="bg-cream rounded-2xl p-8 shadow-2xl">
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-navy font-semibold mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg border-2 border-navy/20 focus:border-red-primary outline-none transition" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block text-navy font-semibold mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg border-2 border-navy/20 focus:border-red-primary outline-none transition" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-navy font-semibold mb-2">Message</label>
+                        <textarea rows="5" class="w-full px-4 py-3 rounded-lg border-2 border-navy/20 focus:border-red-primary outline-none transition resize-none" placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-red-primary hover:bg-burgundy text-cream font-bold py-4 rounded-lg transition transform hover:scale-105">
+                        Send Message
+                    </button>
+                </form>
+                <div class="flex justify-center gap-6 mt-8 pt-8 border-t-2 border-navy/10">
+                    <a href="#" class="text-navy hover:text-red-primary transition transform hover:scale-110">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="text-navy hover:text-red-primary transition transform hover:scale-110">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="text-navy hover:text-red-primary transition transform hover:scale-110">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-burgundy text-cream py-8">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p>&copy; 2026 Nini. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
